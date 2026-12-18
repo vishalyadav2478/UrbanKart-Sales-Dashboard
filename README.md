@@ -103,6 +103,22 @@ The report has 6 pages with a common header and a page navigator.
 3. **Fix East delivery and COD returns:** improve courier coverage in the East and offer incentives for prepaid payment.
 
 
-## Dashboard Screenshots
+- ## Dashboard Screenshots
 
-- **Screenshots:** (https://github.com/vishalyadav2478/UrbanKart-Sales-Dashboard/blob/main/snapshot%20db%20(6).png)
+### 1. Overview
+<img src="Overview.png" alt="Overview page" width="900">
+
+### 2. Products
+<img src="Products.png" alt="Products page" width="900">
+
+### 3. Regions
+<img src="Regions.png" alt="Regions page" width="900">
+
+### 4. Channels
+<img src="Channels.png" alt="Channels page" width="900">
+
+### 5. Returns
+<img src="Returns.png" alt="Returns page" width="900">
+
+### 6. Insights
+<img src="Insights.png" alt="Insights page" width="900">
