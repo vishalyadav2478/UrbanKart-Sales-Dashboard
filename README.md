@@ -105,4 +105,4 @@ The report has 6 pages with a common header and a page navigator.
 
 ## Dashboard Screenshots
 
-- **Screenshots:** [View the dashboard screenshots here]()
+- **Screenshots:** [View the dashboard screenshots here](https://github.com/vishalyadav2478/UrbanKart-Sales-Dashboard/blob/main/snapshot%20db%20(6).png)
